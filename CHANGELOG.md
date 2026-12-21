@@ -7,6 +7,10 @@ group changes under a level-2 heading that matches the release tag, such as
 `## v2.0.0`; the release workflow uses that section as the GitHub release notes
 when the matching tag is pushed.
 
+## v2.7.1
+
+- Fork-only CI verification placeholder.
+
 ## v2.7.0
 
 - **Intelligent UI viewer:** Added a dedicated viewer with a desktop side panel
